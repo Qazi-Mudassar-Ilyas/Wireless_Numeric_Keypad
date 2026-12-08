@@ -83,7 +83,7 @@ The mobile interface uses standard browser technologies. Device-specific testing
 
 ## Project files
 
-- `wireless_keypad.py` — application source code (Version 4.3)
+- `wireless_keypad.py` — application source code (Version 4.3.1)
 - `requirements-build.txt` — dependencies used to package the executable
 - `.github/workflows/build-windows.yml` — automated Windows build and release workflow
 - `.gitignore` — excludes temporary files and generated build output
