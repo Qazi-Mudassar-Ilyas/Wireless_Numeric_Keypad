@@ -40,7 +40,7 @@ except ImportError:
 HOST = "0.0.0.0"
 PORT = 8765
 APP_TITLE = "Wireless Numeric Keypad"
-VERSION = "4.3"
+VERSION = "4.3.1"
 
 VK_CODES = {
     **{str(n): 0x30 + n for n in range(10)},
@@ -476,7 +476,7 @@ body {
     </div>
 
     <div class="footer">
-        Wireless Numeric Keypad · Version 4.3<br>Developed by Qazi Mudassar Ilyas + ChatGPT
+        Wireless Numeric Keypad · Version 4.3.1<br>Developed by Qazi Mudassar Ilyas + ChatGPT
     </div>
 
 </div>
@@ -998,3 +998,5 @@ if __name__ == "__main__":
     # messagebox is imported lazily here to keep the main imports compact.
     from tkinter import messagebox
     tk.messagebox = messagebox
+    app = WirelessKeypadApp(window)
+    window.mainloop()
