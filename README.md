@@ -1,7 +1,5 @@
 # Wireless Numeric Keypad
 
-**Developed by Qazi Mudassar Ilyas + ChatGPT**
-
 A Windows desktop application that turns an Android phone or iPhone into a wireless numeric keypad. The phone connects through its web browser over the same local Wi-Fi network as the Windows computer.
 
 ## Features
